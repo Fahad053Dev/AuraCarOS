@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="auracar-icon.jpg" alt="AuraCarOS Icon" width="100" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="send-icon.jpg" alt="Send to AuraCarOS Icon" width="100" />
+<img src="auracar-icon.jpg" alt="AuraCarOS Icon" width="130" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="send-icon.jpg" alt="Send to AuraCarOS Icon" width="130" />
 
 <h1>AuraCarOS & Send to AuraCarOS</h1>
 
