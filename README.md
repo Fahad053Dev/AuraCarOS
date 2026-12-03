@@ -1,18 +1,8 @@
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="auracar-icon.jpg" alt="AuraCarOS Icon" width="64" />
-    </td>
-    <td width="40"></td>
-    <td align="center" width="120">
-      <img src="send-icon.jpg" alt="Send to AuraCarOS Icon" width="64" />
-    </td>
-  </tr>
-</table>
+<img src="auracar-icon.jpg" alt="AuraCarOS Icon" width="64" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="send-icon.jpg" alt="Send to AuraCarOS Icon" width="64" />
 
-# AuraCarOS & Send to AuraCarOS
+<h1>AuraCarOS & Send to AuraCarOS</h1>
 
 </div>
 
