@@ -20,7 +20,7 @@ Companion Android apps designed for car head units and Android devices to work t
 
 | Home Screen | Maintenance & GPS / Prayers & Adhkar | File Transfer |
 | :---: | :---: | :---: |
-| ![Home Screen](screenshots/home.png) | ![Features](screenshots/features.png) | ![Transfer](screenshots/transfer.png) |
+| ![Home Screen](home.png) | ![Features](features.png) | ![Transfer](transfer.png) |
 
 ## Downloads
 
