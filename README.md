@@ -1,4 +1,6 @@
-# AuraCarOS & Send to AuraCarOS
+# <img src="auracar-icon.png" alt="AuraCarOS Icon" width="48" align="absmiddle" /> <img src="send-icon.png" alt="Send to AuraCarOS Icon" width="48" align="absmiddle" /> AuraCarOS & Send to AuraCarOS
+
+I wasn't really satisfied with the look and feel of my car's head unit, so I wanted to build a calmer, more relaxing launcher experience for driving—bringing together a relaxing UI, vehicle maintenance tracking integrated with **إعتني بسيارتك** and GPS mileage tracking, daily Adhkar/Duas with upcoming prayer alerts, and seamless local file transfers from a phone. I built this project with the help of AI and welcome any feedback, advice, or suggestions to improve it.
 
 Companion Android apps designed for car head units and Android devices to work together over local Wi-Fi or a mobile hotspot—no cables, no external internet required, and zero personal data collected.
 
@@ -6,15 +8,15 @@ Companion Android apps designed for car head units and Android devices to work t
 
 ## Key Features
 
-### 1. AuraCarOS (Head Unit Launcher & Receiver)
-* **Deep Home Screen Customization:** Long-press on any element on the home screen to customize it to your setup.
-* **Maintenance Tracking & GPS Mileage:** Track maintenance schedules through integration with **Aetni (إعتني بسيارتك)** with automatic mileage/odometer calculation using GPS.
-* **Prayers & Adhkar:** Built-in prayer times and daily Adhkar / remembrances accessible while driving.
-* **Local File Receiver:** Receives files sent from your phone over local Wi-Fi or hotspot.
+### 1. AuraCarOS (Head Unit Launcher & Receiver — Only 1 App Needed on the Head Unit)
+- **Relaxing & Customizable UI:** A calm home screen designed for driving, with deep customization when long-pressing any element on the screen.
+- **Maintenance Tracking & GPS Mileage:** Track maintenance schedules through integration with **إعتني بسيارتك (Aetni)** with automatic mileage/odometer calculation using GPS.
+- **Prayers, Duas & Adhkar:** Built-in daily Adhkar and Duas along with alerts when prayer time is approaching, accessible while driving.
+- **Built-in Local File Receiver:** Receives files sent from your phone over local Wi-Fi or hotspot—no separate file-receiver app needs to be installed on the head unit.
 
 ### 2. Send to AuraCarOS (Phone Companion App)
-* Send photos, videos, APKs, and other files directly from your phone to a compatible AuraCarOS head unit over local Wi-Fi or hotspot.
-* Works locally without cables or cloud/internet reliance, with zero personal data collection.
+- Send photos, videos, APKs, and other files directly from your phone into **AuraCarOS** on the head unit over local Wi-Fi or hotspot.
+- Works locally without cables or cloud/internet reliance, with zero personal data collection.
 
 ## Screenshots
 
@@ -29,7 +31,7 @@ Companion Android apps designed for car head units and Android devices to work t
 
 ## Downloads
 
-* **Direct APK Downloads:** Visit the [Releases](https://github.com/Fahadksa64i/AuraCarOS/releases) page to download the latest `.apk` files.
-* **Google Play Closed Testing:**
-  * **AuraCarOS:** Join [Google Group](https://groups.google.com/g/auracaros-tester) then [Opt-in on Web](https://play.google.com/apps/testing/com.Auracar.launcher)
-  * **Send to AuraCarOS:** Join [Google Group](https://groups.google.com/g/send_to_auracarOS) then [Opt-in on Web](https://play.google.com/apps/testing/com.AuraCar.Send)
+- **Direct APK Downloads:** Visit the [Releases](https://github.com/Fahadksa64i/AuraCarOS/releases) page to download the latest `.apk` files (64-bit & 32-bit).
+- **Google Play Closed Testing:**
+  - **AuraCarOS:** Join [Google Group](https://groups.google.com/g/auracaros-tester) then [Opt-in on Web](https://play.google.com/apps/testing/com.Auracar.launcher)
+  - **Send to AuraCarOS:** Join [Google Group](https://groups.google.com/g/send_to_auracarOS) then [Opt-in on Web](https://play.google.com/apps/testing/com.AuraCar.Send)
