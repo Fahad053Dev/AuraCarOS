@@ -1,4 +1,18 @@
-# <img src="auracar-icon.jpg" alt="AuraCarOS Icon" width="48" align="absmiddle" /> <img src="send-icon.jpg" alt="Send to AuraCarOS Icon" width="48" align="absmiddle" /> AuraCarOS & Send to AuraCarOS
+# AuraCarOS & Send to AuraCarOS
+
+<table>
+  <tr>
+    <td align="center" width="160">
+      <img src="auracar-icon.jpg" alt="AuraCarOS Icon" width="64" /><br />
+      <sub><b>AuraCarOS</b></sub>
+    </td>
+    <td width="40"></td>
+    <td align="center" width="180">
+      <img src="send-icon.jpg" alt="Send to AuraCarOS Icon" width="64" /><br />
+      <sub><b>Send to AuraCarOS</b></sub>
+    </td>
+  </tr>
+</table>
 
 I wasn't really satisfied with the look and feel of my car's head unit, so I wanted to build a calmer, more relaxing launcher experience for driving—bringing together a relaxing UI, vehicle maintenance tracking integrated with **إعتني بسيارتك** and GPS mileage tracking, daily Adhkar/Duas with upcoming prayer alerts, and seamless local file transfers from a phone. I built this project with the help of AI and welcome any feedback, advice, or suggestions to improve it.
 
