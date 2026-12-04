@@ -10,8 +10,6 @@ I wasn't really satisfied with the look and feel of my car's head unit, so I wan
 
 Companion Android apps designed for car head units and Android devices to work together over local Wi-Fi or a mobile hotspot—no cables, no external internet required, and zero personal data collected.
 
-> **Important Note on Google Play Testing:** Downloading APKs from GitHub is useful for quick preview or testing on devices, **but does not count toward Google Play's 12-tester / 14-day closed testing requirement**. To help with Google Play closed testing, opt in using the Google Play links below.
-
 ## Key Features
 
 ### 1. AuraCarOS (Head Unit Launcher & Receiver — Only 1 App Needed on the Head Unit)
@@ -38,6 +36,3 @@ Companion Android apps designed for car head units and Android devices to work t
 ## Downloads
 
 - **Direct APK Downloads:** Visit the [Releases](https://github.com/Fahadksa64i/AuraCarOS/releases) page to download the latest `.apk` files (64-bit & 32-bit).
-- **Google Play Closed Testing:**
-  - **AuraCarOS:** Join [Google Group](https://groups.google.com/g/auracaros-tester) then [Opt-in on Web](https://play.google.com/apps/testing/com.Auracar.launcher)
-  - **Send to AuraCarOS:** Join [Google Group](https://groups.google.com/g/send_to_auracarOS) then [Opt-in on Web](https://play.google.com/apps/testing/com.AuraCar.Send)
